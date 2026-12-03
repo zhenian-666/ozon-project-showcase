@@ -1,0 +1,297 @@
+{
+ "success": true,
+ "data": {
+  "currency": "CNY",
+  "price_unit": "per_1m_tokens",
+  "updated_at": "2026-12-04T04:51:57+08:00",
+  "models": [
+   {
+    "group_name": "DeepSeek-福利",
+    "model_name": "deepseek-v4.1-flash",
+    "input_price": 0.02,
+    "output_price": 0.08,
+    "cache_input_price": 0.0004
+   },
+   {
+    "group_name": "DeepSeek-谷价",
+    "model_name": "deepseek-v4.1-flash",
+    "input_price": 0.09,
+    "output_price": 0.36,
+    "cache_input_price": 0.0018
+   },
+   {
+    "group_name": "DeepSeek-峰价",
+    "model_name": "deepseek-v4-pro",
+    "input_price": 0.45,
+    "output_price": 1.35,
+    "cache_input_price": 0.015
+   },
+   {
+    "group_name": "DeepSeek-峰价",
+    "model_name": "deepseek-v4.1-flash",
+    "input_price": 0.1,
+    "output_price": 0.4,
+    "cache_input_price": 0.002
+   },
+   {
+    "group_name": "DeepSeek-90缓",
+    "model_name": "deepseek-v4.1-flash",
+    "input_price": 0.1,
+    "output_price": 0.4,
+    "cache_input_price": 0.002
+   },
+   {
+    "group_name": "DeepSeek-自部署满血",
+    "model_name": "deepseek-v4.1-flash",
+    "input_price": 0.15,
+    "output_price": 0.6,
+    "cache_input_price": 0.003
+   },
+   {
+    "group_name": "DeepSeek-自部署满血",
+    "model_name": "deepseek-v4.1-flash-1017",
+    "input_price": 0.15,
+    "output_price": 0.6,
+    "cache_input_price": 0.003
+   },
+   {
+    "group_name": "DeepSeek-满血",
+    "model_name": "deepseek-v4-pro",
+    "input_price": 0.81,
+    "output_price": 2.43,
+    "cache_input_price": 0.027
+   },
+   {
+    "group_name": "DeepSeek-满血",
+    "model_name": "deepseek-v4.1-flash",
+    "input_price": 0.18,
+    "output_price": 0.72,
+    "cache_input_price": 0.0036
+   },
+   {
+    "group_name": "DeepSeek-99缓",
+    "model_name": "deepseek-v4.1-flash",
+    "input_price": 0.2,
+    "output_price": 0.8,
+    "cache_input_price": 0.004
+   },
+   {
+    "group_name": "DeepSeek-1017",
+    "model_name": "deepseek-v4.1-flash",
+    "input_price": 0.22,
+    "output_price": 0.88,
+    "cache_input_price": 0.0044
+   },
+   {
+    "group_name": "DeepSeek-1017",
+    "model_name": "deepseek-v4.1-flash-1017",
+    "input_price": 0.22,
+    "output_price": 0.88,
+    "cache_input_price": 0.0044
+   },
+   {
+    "group_name": "DeepSeek-官Key峰价",
+    "model_name": "deepseek-v4.1-flash",
+    "input_price": 0.27,
+    "output_price": 1.08,
+    "cache_input_price": 0.0054
+   },
+   {
+    "group_name": "GLM-全家桶",
+    "model_name": "glm-5.3",
+    "input_price": 0.64,
+    "output_price": 2.24,
+    "cache_input_price": 0.16
+   },
+   {
+    "group_name": "GLM-全家桶",
+    "model_name": "glm-5.3-flash",
+    "input_price": 0.064,
+    "output_price": 0.224,
+    "cache_input_price": 0.0184
+   },
+   {
+    "group_name": "GLM-全家桶",
+    "model_name": "kimi-k3.1-pro",
+    "input_price": 1.04,
+    "output_price": 5.44,
+    "cache_input_price": 0.104
+   },
+   {
+    "group_name": "GLM-特价",
+    "model_name": "deepseek-v4-pro",
+    "input_price": 0.45,
+    "output_price": 1.35,
+    "cache_input_price": 0.015
+   },
+   {
+    "group_name": "GLM-特价",
+    "model_name": "deepseek-v4.1-flash",
+    "input_price": 0.1,
+    "output_price": 0.4,
+    "cache_input_price": 0.002
+   },
+   {
+    "group_name": "GLM-特价",
+    "model_name": "glm-5.2",
+    "input_price": 0.8,
+    "output_price": 2.8,
+    "cache_input_price": 0.2
+   },
+   {
+    "group_name": "GLM-特价",
+    "model_name": "glm-5.3",
+    "input_price": 0.8,
+    "output_price": 2.8,
+    "cache_input_price": 0.2
+   },
+   {
+    "group_name": "GLM-特价",
+    "model_name": "glm-5.3-flash",
+    "input_price": 0.08,
+    "output_price": 0.28,
+    "cache_input_price": 0.023
+   },
+   {
+    "group_name": "GLM-特价",
+    "model_name": "hy4-preview",
+    "input_price": 0.6,
+    "output_price": 1.8,
+    "cache_input_price": 0.03
+   },
+   {
+    "group_name": "GLM-特价",
+    "model_name": "kimi-k2.7-code",
+    "input_price": 0.65,
+    "output_price": 2.7,
+    "cache_input_price": 0.13
+   },
+   {
+    "group_name": "GLM-特价",
+    "model_name": "kimi-k3",
+    "input_price": 2.0,
+    "output_price": 10.0,
+    "cache_input_price": 0.2
+   },
+   {
+    "group_name": "GLM-特价",
+    "model_name": "kimi-k3.1-pro",
+    "input_price": 1.3,
+    "output_price": 6.8,
+    "cache_input_price": 0.13
+   },
+   {
+    "group_name": "GLM-特价",
+    "model_name": "mimo-v2.5-pro",
+    "input_price": 0.31,
+    "output_price": 0.61,
+    "cache_input_price": 0.01
+   },
+   {
+    "group_name": "GLM-特价",
+    "model_name": "mimo-v2.6-flash",
+    "input_price": 0.1,
+    "output_price": 0.2,
+    "cache_input_price": 0.002
+   },
+   {
+    "group_name": "GLM-特价",
+    "model_name": "mimo-v2.6-pro",
+    "input_price": 0.3,
+    "output_price": 0.6,
+    "cache_input_price": 0.0025
+   },
+   {
+    "group_name": "GLM-特价",
+    "model_name": "qwen3.7-max",
+    "input_price": 1.2,
+    "output_price": 3.6,
+    "cache_input_price": 0.24
+   },
+   {
+    "group_name": "GLM-特价",
+    "model_name": "qwen3.8-max",
+    "input_price": 1.2,
+    "output_price": 3.6,
+    "cache_input_price": 0.24
+   },
+   {
+    "group_name": "GLM-C01",
+    "model_name": "glm-5.3",
+    "input_price": 0.88,
+    "output_price": 3.08,
+    "cache_input_price": 0.22
+   },
+   {
+    "group_name": "GLM-C01",
+    "model_name": "glm-5.3-flash",
+    "input_price": 0.088,
+    "output_price": 0.308,
+    "cache_input_price": 0.0253
+   },
+   {
+    "group_name": "GLM-C01",
+    "model_name": "kimi-k3",
+    "input_price": 2.2,
+    "output_price": 11.0,
+    "cache_input_price": 0.22
+   },
+   {
+    "group_name": "Kimi-全家桶",
+    "model_name": "glm-5.3",
+    "input_price": 0.64,
+    "output_price": 2.24,
+    "cache_input_price": 0.16
+   },
+   {
+    "group_name": "Kimi-全家桶",
+    "model_name": "glm-5.3-flash",
+    "input_price": 0.064,
+    "output_price": 0.224,
+    "cache_input_price": 0.0184
+   },
+   {
+    "group_name": "Kimi-全家桶",
+    "model_name": "kimi-k3.1-pro",
+    "input_price": 1.04,
+    "output_price": 5.44,
+    "cache_input_price": 0.104
+   },
+   {
+    "group_name": "Kimi-标准",
+    "model_name": "kimi-k3",
+    "input_price": 2.4,
+    "output_price": 12.0,
+    "cache_input_price": 0.24
+   },
+   {
+    "group_name": "Kimi-标准",
+    "model_name": "kimi-k3.1-pro",
+    "input_price": 1.56,
+    "output_price": 8.16,
+    "cache_input_price": 0.156
+   },
+   {
+    "group_name": "Kimi-K3",
+    "model_name": "kimi-k3",
+    "input_price": 3.6,
+    "output_price": 18.0,
+    "cache_input_price": 0.36
+   },
+   {
+    "group_name": "Kimi-K3",
+    "model_name": "kimi-k3.1-pro",
+    "input_price": 2.34,
+    "output_price": 12.24,
+    "cache_input_price": 0.234
+   },
+   {
+    "group_name": "Kimi-K3.1Pro",
+    "model_name": "kimi-k3.1-pro",
+    "input_price": 2.99,
+    "output_price": 15.64,
+    "cache_input_price": 0.299
+   }
+  ]
+ }
+}
